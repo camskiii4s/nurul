@@ -1,0 +1,974 @@
+/* =====================================================
+   GOOGLE FONTS
+===================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+/* =====================================================
+   ROOT VARIABLES
+===================================================== */
+
+:root{
+
+    --bg:#FFF8F5;
+    --white:#ffffff;
+    --text:#3f3f3f;
+    --text-light:#777;
+    --primary:#D89C94;
+    --primary-dark:#C37B73;
+    --shadow:0 18px 45px rgba(0,0,0,.08);
+    --radius:20px;
+    --transition:.35s ease;
+
+}
+
+/* =====================================================
+   RESET
+===================================================== */
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    overflow-x:hidden;
+
+}
+
+/* =====================================================
+   GLOBAL
+===================================================== */
+
+img{
+
+    max-width:100%;
+    display:block;
+
+}
+
+a{
+
+    text-decoration:none;
+
+}
+
+section{
+
+    padding:90px 20px;
+
+}
+
+.container{
+
+    width:min(1100px,92%);
+    margin:auto;
+
+}
+
+.section-title{
+
+    text-align:center;
+    margin-bottom:55px;
+
+}
+
+.section-title h2{
+
+    font-family:'Playfair Display',serif;
+    font-size:42px;
+    margin-bottom:10px;
+
+}
+
+.section-title p{
+
+    color:var(--text-light);
+
+}
+
+/* =====================================================
+   LOADER
+===================================================== */
+
+#loader{
+
+    position:fixed;
+    inset:0;
+    background:#FFF8F5;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+    transition:.8s;
+
+}
+
+.loader-content{
+
+    text-align:center;
+
+}
+
+.loader-content .heart{
+
+    font-size:60px;
+    color:var(--primary);
+    animation:heartbeat 1.2s infinite;
+
+}
+
+.loader-content h2{
+
+    margin-top:20px;
+    font-size:22px;
+    font-family:'Playfair Display',serif;
+
+}
+
+@keyframes heartbeat{
+
+    0%,100%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.15);
+
+    }
+
+}
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.hero{
+
+    min-height:100vh;
+
+    background:
+        linear-gradient(rgba(255,248,245,.55),
+        rgba(255,248,245,.55)),
+        url("images/cover.jpg") center/cover no-repeat;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    position:relative;
+
+}
+
+.overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    backdrop-filter:blur(3px);
+
+}
+
+.hero-content{
+
+    position:relative;
+
+    z-index:2;
+
+    max-width:700px;
+
+    padding:20px;
+
+}
+
+.subtitle{
+
+    display:inline-block;
+
+    background:rgba(255,255,255,.8);
+
+    padding:10px 22px;
+
+    border-radius:50px;
+
+    color:var(--primary-dark);
+
+    margin-bottom:25px;
+
+    box-shadow:var(--shadow);
+
+}
+
+.hero h1{
+
+    font-family:'Playfair Display',serif;
+
+    font-size:clamp(50px,8vw,85px);
+
+    margin-bottom:15px;
+
+    color:#2f2f2f;
+
+}
+
+.hero h2{
+
+    font-size:30px;
+
+    margin-bottom:25px;
+
+    color:var(--primary-dark);
+
+    font-family:'Playfair Display',serif;
+
+}
+
+.hero p{
+
+    max-width:600px;
+
+    margin:auto;
+
+    color:#555;
+
+    line-height:1.8;
+
+    font-size:18px;
+
+}
+
+/* =====================================================
+   BUTTON
+===================================================== */
+
+.btn{
+
+    display:inline-block;
+
+    margin-top:40px;
+
+    background:var(--primary);
+
+    color:white;
+
+    padding:16px 38px;
+
+    border-radius:50px;
+
+    transition:var(--transition);
+
+    box-shadow:var(--shadow);
+
+}
+
+.btn:hover{
+
+    background:var(--primary-dark);
+
+    transform:translateY(-4px);
+
+}
+
+/* =====================================================
+   SCROLL ICON
+===================================================== */
+
+.scroll-down{
+
+    position:absolute;
+
+    bottom:35px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    font-size:28px;
+
+    color:var(--primary-dark);
+
+    animation:down 1.8s infinite;
+
+}
+
+@keyframes down{
+
+    0%,100%{
+
+        transform:translate(-50%,0);
+
+    }
+
+    50%{
+
+        transform:translate(-50%,10px);
+
+    }
+
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media(max-width:768px){
+
+    .hero h1{
+
+        font-size:52px;
+
+    }
+
+    .hero h2{
+
+        font-size:26px;
+
+    }
+
+    .hero p{
+
+        font-size:16px;
+
+    }
+
+    .section-title h2{
+
+        font-size:34px;
+
+    }
+
+}
+
+/* =====================================================
+   BIRTHDAY LETTER
+===================================================== */
+
+#letter{
+
+    background:#ffffff;
+
+}
+
+.letter-card{
+
+    max-width:850px;
+
+    margin:0 auto;
+
+    background:#ffffff;
+
+    padding:50px;
+
+    border-radius:var(--radius);
+
+    box-shadow:var(--shadow);
+
+    line-height:2;
+
+}
+
+.letter-card p{
+
+    margin-bottom:20px;
+
+    color:#555;
+
+    font-size:17px;
+
+}
+
+.letter-card p:first-child{
+
+    font-family:'Playfair Display',serif;
+
+    font-size:30px;
+
+    color:var(--primary-dark);
+
+}
+
+/* =====================================================
+   GALLERY
+===================================================== */
+
+#gallery{
+
+    background:var(--bg);
+
+}
+
+.gallery{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+    gap:22px;
+
+}
+
+.gallery a{
+
+    display:block;
+
+    overflow:hidden;
+
+    border-radius:18px;
+
+    box-shadow:var(--shadow);
+
+    transition:var(--transition);
+
+}
+
+.gallery img{
+
+    width:100%;
+
+    height:280px;
+
+    object-fit:cover;
+
+    transition:.45s;
+
+}
+
+.gallery a:hover{
+
+    transform:translateY(-6px);
+
+}
+
+.gallery a:hover img{
+
+    transform:scale(1.05);
+
+}
+
+/* =====================================================
+   LOVE SECTION
+===================================================== */
+
+.love-section{
+
+    text-align:center;
+
+}
+
+.love-button{
+
+    border:none;
+
+    background:linear-gradient(
+        135deg,
+        var(--primary),
+        var(--primary-dark)
+    );
+
+    color:#fff;
+
+    padding:18px 42px;
+
+    font-size:17px;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    transition:var(--transition);
+
+    box-shadow:var(--shadow);
+
+}
+
+.love-button:hover{
+
+    transform:translateY(-5px);
+
+    opacity:.95;
+
+}
+
+/* =====================================================
+   MODAL
+===================================================== */
+
+.modal{
+
+    position:fixed;
+
+    inset:0;
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:rgba(0,0,0,.45);
+
+    backdrop-filter:blur(5px);
+
+    z-index:9999;
+
+}
+
+.modal-content{
+
+    width:min(500px,90%);
+
+    background:#fff;
+
+    border-radius:24px;
+
+    padding:45px;
+
+    text-align:center;
+
+    position:relative;
+
+    box-shadow:0 25px 60px rgba(0,0,0,.18);
+
+}
+
+.modal-content h2{
+
+    font-size:55px;
+
+    margin-bottom:15px;
+
+}
+
+.modal-content h3{
+
+    font-family:'Playfair Display',serif;
+
+    margin-bottom:20px;
+
+    font-size:32px;
+
+}
+
+.modal-content p{
+
+    margin:10px 0;
+
+    color:#666;
+
+    font-size:17px;
+
+}
+
+/* Close Button */
+
+.close{
+
+    position:absolute;
+
+    top:18px;
+
+    right:22px;
+
+    font-size:28px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.close:hover{
+
+    color:var(--primary-dark);
+
+    transform:rotate(90deg);
+
+}
+
+/* =====================================================
+   HOVER EFFECT
+===================================================== */
+
+.gallery a,
+.love-button,
+.btn{
+
+    transition:all .35s ease;
+
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media(max-width:768px){
+
+    .letter-card{
+
+        padding:35px 25px;
+
+    }
+
+    .letter-card p{
+
+        font-size:16px;
+
+    }
+
+    .gallery{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .gallery img{
+
+        height:240px;
+
+    }
+
+    .modal-content{
+
+        padding:35px 25px;
+
+    }
+
+    .modal-content h3{
+
+        font-size:26px;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    .love-button{
+
+        width:100%;
+
+        padding:16px;
+
+    }
+
+}
+
+/* =====================================================
+   RELATIONSHIP COUNTER
+===================================================== */
+
+#counter{
+
+    background:#ffffff;
+
+}
+
+.counter-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+
+    gap:20px;
+
+    margin-top:50px;
+
+}
+
+.counter-box{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:35px 20px;
+
+    text-align:center;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.counter-box:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.counter-box h3{
+
+    font-size:42px;
+
+    color:var(--primary-dark);
+
+    font-family:'Playfair Display',serif;
+
+}
+
+.counter-box span{
+
+    display:block;
+
+    margin-top:8px;
+
+    color:#777;
+
+    font-size:14px;
+
+    letter-spacing:1px;
+
+    text-transform:uppercase;
+
+}
+
+/* =====================================================
+   MUSIC BUTTON
+===================================================== */
+
+#musicBtn{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:25px;
+
+    width:60px;
+
+    height:60px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:var(--primary);
+
+    color:#fff;
+
+    font-size:26px;
+
+    cursor:pointer;
+
+    box-shadow:0 20px 40px rgba(0,0,0,.18);
+
+    transition:.35s;
+
+    z-index:999;
+
+}
+
+#musicBtn:hover{
+
+    transform:scale(1.1);
+
+    background:var(--primary-dark);
+
+}
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+footer{
+
+    background:#FFF8F5;
+
+    text-align:center;
+
+    padding:60px 20px;
+
+    border-top:1px solid rgba(0,0,0,.05);
+
+}
+
+footer h3{
+
+    font-family:'Playfair Display',serif;
+
+    margin-bottom:15px;
+
+    color:var(--primary-dark);
+
+}
+
+footer p{
+
+    color:#777;
+
+    margin:6px 0;
+
+}
+
+/* =====================================================
+   FADE ANIMATION
+===================================================== */
+
+.fade-up{
+
+    opacity:0;
+
+    transform:translateY(30px);
+
+    animation:fadeUp .8s forwards;
+
+}
+
+@keyframes fadeUp{
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* =====================================================
+   CUSTOM SCROLLBAR
+===================================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#F8ECE8;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--primary);
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:var(--primary-dark);
+
+}
+
+/* =====================================================
+   IMAGE EFFECT
+===================================================== */
+
+.gallery img{
+
+    border-radius:18px;
+
+}
+
+.gallery img:hover{
+
+    filter:brightness(.95);
+
+}
+
+/* =====================================================
+   SELECTION
+===================================================== */
+
+::selection{
+
+    background:var(--primary);
+
+    color:#fff;
+
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media(max-width:992px){
+
+    .counter-grid{
+
+        grid-template-columns:repeat(3,1fr);
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .counter-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    #musicBtn{
+
+        width:55px;
+
+        height:55px;
+
+        font-size:22px;
+
+        right:18px;
+
+        bottom:18px;
+
+    }
+
+    footer{
+
+        padding:45px 20px;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    .counter-grid{
+
+        grid-template-columns:1fr 1fr;
+
+        gap:15px;
+
+    }
+
+    .counter-box{
+
+        padding:25px 15px;
+
+    }
+
+    .counter-box h3{
+
+        font-size:34px;
+
+    }
+
+}
